@@ -1,0 +1,125 @@
+<!--
+Create a jobApplication.html file. In html file, create a job application form including text field for personal detail section [
+name, email, contact, gender (type radio), province (selection option) ], Higher Education Section [education level (select-option - high school/ master level/ phd level)],
+Work Experience Section [ previous company name, experience level(1 year/ 2 year/ 3 year/)], Other Details like Cover letter and CV (file).
+ -->
+
+
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Job Application Form</title>
+</head>
+
+<body>
+
+    <h1>Job Application Form</h1>
+
+    <form>
+
+        <h2>Personal Information</h2>
+
+        Name:
+        <input type="text" name="name" value="Ranjit Gautam" required>
+        <br><br>
+
+        Email:
+        <input type="email" name="email" value="gautamranjit99@gmail.com" required>
+        <br><br>
+
+        Contact:
+        <input type="text" name="contact" placeholder="Enter your contact number">
+        <br><br>
+
+        Gender:
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="female"> Female
+        <input type="radio" name="gender" value="other"> Other
+        <br><br>
+
+        Province:
+        <select name="province" required>
+            <option>Select Province</option>
+            <option>Koshi Province</option>
+            <option>Madhesh Province</option>
+            <option>Bagmati Province</option>
+            <option>Gandaki Province</option>
+            <option>Karnali Province</option>
+            <option>Sudurpashchim Province</option>
+        </select>
+
+        <br><br>
+
+        <h2>Skills</h2>
+
+        <input type="checkbox" name="skill1" value="HTML"> HTML
+        <input type="checkbox" name="skill2" value="CSS"> CSS
+        <input type="checkbox" name="skill3" value="JavaScript"> JavaScript
+        <input type="checkbox" name="skill4" value="Python"> Python
+        <input type="checkbox" name="skill5" value="Java"> Java
+        <input type="checkbox" name="skill6" value="SQL"> SQL
+        <input type="checkbox" name="skill7" value="Communication"> Communication
+        <input type="checkbox" name="skill8" value="Problem Solving"> Problem Solving
+
+        <br><br>
+
+        <h2>Higher Education</h2>
+
+        Education Level:
+        <select name="education" required>
+            <option>Select Education</option>
+            <option>High School</option>
+            <option>Bachelor Degree</option>
+            <option>Master Degree</option>
+        </select>   
+
+        <br><br>
+
+        <h2>Work Experience</h2>
+
+        Previous Company:
+        <input type="text" name="company" placeholder="Enter company name">
+        <br><br>
+
+        Years of Experience:
+        <select name="experience">
+            <option>Select Experience</option>
+            <option>1 Year</option>
+            <option>2 Year</option>
+            <option>3 Year</option>
+        </select>
+
+        <br><br>
+
+        <h2>Cover Letter</h2>
+
+        <textarea name="coverletter" rows="12" cols="70">Dear Hiring Manager,
+
+I am writing to apply for the available IT position in your company. I am currently studying BSc IT and have a strong interest in technology, web development, cyber security, and IT support.
+
+I have basic knowledge of HTML, CSS, JavaScript, Python, SQL, and other computer-related technologies. I am also interested in learning new technologies and improving my practical skills. I am a hardworking, responsible, and motivated person who can work both independently and as part of a team.
+
+Although I am at the beginning of my professional career, I am eager to gain practical experience and contribute my skills to your organization. I believe this opportunity will help me develop my technical knowledge while allowing me to contribute positively to the team.
+
+Thank you for considering my application. I would be grateful for the opportunity to discuss my application further.
+
+Sincerely,
+Ranjit Gautam</textarea>
+
+        <br><br>
+
+        <h2>Upload CV</h2>
+
+        <input type="file" name="cv" accept=".pdf">
+
+        <br><br>
+
+        <input type="submit" value="Submit Application">
+
+    </form>
+
+</body>
+
+</html>
